@@ -5,6 +5,7 @@
 **BS Data Science student at FAST NUCES, Islamabad** · expected June 2028<br>
 **Open to internships** in Data Science and Data Analytics, then AI / Machine Learning and software roles
 
+[![View my portfolio](https://img.shields.io/badge/View_my_portfolio_%E2%86%92-1a7f37?style=for-the-badge&logo=githubpages&logoColor=white)](https://abdullahwaheed0112.github.io)
 [![Email me](https://img.shields.io/badge/Email_me-2a78d6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullahwaheed0112@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge)](https://linkedin.com/in/abdullah-waheed-05a5a1416)
 [![See my work](https://img.shields.io/badge/See_my_work-24292f?style=for-the-badge&logo=github&logoColor=white)](#featured-projects)
