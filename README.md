@@ -1,181 +1,99 @@
-# Hi, I'm Abdullah Waheed 👋
+# Abdullah Waheed
 
-🎓 **Data Science & AI Undergraduate at FAST NUCES**
+### I find out whether the data really supports the decision, and build what is needed to check it.
 
-📊 Passionate about **Data Analytics, Machine Learning, Predictive Modeling, and Data-Driven Problem Solving**
+BS Data Science student at **FAST NUCES, Islamabad** (expected June 2028).
+**Looking for internships** in **Data Science and Data Analytics**, then **AI / Machine Learning**, and software roles.
 
-📍 Pakistan
-
-💼 Currently seeking **Data Analytics** and **Machine Learning** internship opportunities
-
----
-
-## 🚀 About Me
-
-I am a Data Science & Artificial Intelligence student at FAST NUCES with a strong interest in transforming data into actionable insights and intelligent solutions.
-
-My work spans data analytics, machine learning, computer vision, and software systems that leverage data to solve real-world problems. I enjoy exploring datasets, identifying patterns, building predictive models, and developing applications that bridge analytics with practical implementation.
-
-### Currently Expanding My Skills In
-
-* Python
-* SQL
-* Data Analytics
-* Machine Learning
-* Statistics
-* Data Visualization
-* Database Systems
+[![Email](https://img.shields.io/badge/Email-abdullahwaheed0112%40gmail.com-2a78d6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullahwaheed0112@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge)](https://linkedin.com/in/abdullah-waheed-05a5a1416)
 
 ---
 
-## 🔭 Current Focus
+## Problems I have worked on
 
-* Building end-to-end Data Science projects
-* Developing machine learning models for prediction and classification
-* Improving SQL and database design skills
-* Creating dashboards and visualizations
-* Exploring computer vision applications
-* Applying analytics to real-world datasets
-* Preparing for Data Analytics and Machine Learning internships
-
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-
-* Python
-* SQL
-
-### Data Analysis & Visualization
-
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* Power BI
-
-### Machine Learning
-
-* Scikit-learn
-* Feature Engineering
-* Predictive Modeling
-* Model Evaluation
-* Classification
-
-### Databases
-
-* MySQL
-* MongoDB
-* Pinecone Vector Database
-
-### AI & Computer Vision
-
-* OpenCV
-* PyTorch
-* TensorFlow
-* Transformers
-
-### Backend Development
-
-* Flask
-* REST APIs
-
-### Tools
-
-* Git
-* GitHub
-* Jupyter Notebook
-* Google Colab
+| Problem | What I found or fixed |
+|---|---|
+| Should a delivery company triple promo spending? | [Promo orders rate **lower** inside every city](https://github.com/abdullahwaheed0112/quickbite-delivery-analysis), although they look higher nationally |
+| Why does a popular heart dataset give near-perfect scores? | [**70% of its rows are duplicates**](https://github.com/abdullahwaheed0112/heart-disease-prediction); honest accuracy is 83.6% |
+| Can a warehouse load a fast sales stream without losing rows? | [**397,884 of 397,884 loaded**](https://github.com/abdullahwaheed0112/retail-dw-meshjoin) with a streaming join |
+| Why did a C++ pipeline report devices that did not exist? | [An incomplete pipe read **dropped half the data**](https://github.com/abdullahwaheed0112/Parallel-CSV-parser-in-C); fixed and verified |
 
 ---
 
-## 🏆 Featured Projects
+## Data Science and Data Analytics
 
-### 📌 Multimodal Vector Search System
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/abdullahwaheed0112/quickbite-delivery-analysis">QuickBite delivery analysis</a></h3>
+<a href="https://github.com/abdullahwaheed0112/quickbite-delivery-analysis"><img src="https://raw.githubusercontent.com/abdullahwaheed0112/quickbite-delivery-analysis/main/q1_figures/memo_1_promo_simpson.png" alt="Promo ratings by city"></a>
+<p>Tested three budget proposals against 192,608 orders and wrote the board memo. None was supported.</p>
+<p><sub>Python · pandas · statsmodels · course assignment</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/abdullahwaheed0112/heart-disease-prediction">Heart disease prediction</a></h3>
+<a href="https://github.com/abdullahwaheed0112/heart-disease-prediction"><img src="https://raw.githubusercontent.com/abdullahwaheed0112/heart-disease-prediction/main/docs/images/04_roc_curves.png" alt="ROC curves"></a>
+<p>Removed duplicate data and fixed reversed labels; 0.91 ROC AUC on held-out patients, with confidence intervals.</p>
+<p><sub>scikit-learn · XGBoost · cross-validation</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/abdullahwaheed0112/retail-dw-meshjoin">Retail data warehouse</a></h3>
+<a href="https://github.com/abdullahwaheed0112/retail-dw-meshjoin"><img src="https://raw.githubusercontent.com/abdullahwaheed0112/retail-dw-meshjoin/main/docs/images/monthly_revenue.png" alt="Monthly revenue"></a>
+<p>Streaming ETL into a MySQL star schema with 20 OLAP queries.</p>
+<p><sub>Python · MySQL · MESHJOIN · course project</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/abdullahwaheed0112/customer-behaviour-analysis">Customer shopping behaviour</a></h3>
+<a href="https://github.com/abdullahwaheed0112/customer-behaviour-analysis"><img src="https://raw.githubusercontent.com/abdullahwaheed0112/customer-behaviour-analysis/main/docs/images/05_powerbi_dashboard.png" alt="Power BI dashboard"></a>
+<p>Tested whether any customer group really spends more, and corrected claims that did not hold. Synthetic data.</p>
+<p><sub>Python · SQL · Power BI · hypothesis testing</sub></p>
+</td>
+</tr>
+</table>
 
-**Tech Stack:** Python, PyTorch, Transformers, Pinecone, NumPy
+## AI and Machine Learning
 
-* Built an image-text retrieval system using CLIP embeddings and vector search
-* Implemented semantic retrieval between images and text
-* Developed image similarity search using embedding vectors
-* Built KNN-based image classification using vector databases
-* Evaluated retrieval performance across embedding-based approaches
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/abdullahwaheed0112/VectorView">VectorView</a></h3>
+<a href="https://github.com/abdullahwaheed0112/VectorView"><img src="https://raw.githubusercontent.com/abdullahwaheed0112/VectorView/main/docs/images/01_task1_image_similarity.png" alt="Image search results"></a>
+<p>Image and text search with CLIP: 98.8% nearest-neighbour accuracy on 500 photos with no trained classifier.</p>
+<p><sub>PyTorch · Transformers · CLIP · lab project</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/abdullahwaheed0112/hallucination-attribution-study">Finding where AI agents go wrong</a></h3>
+<a href="https://github.com/abdullahwaheed0112/hallucination-attribution-study"><img src="https://raw.githubusercontent.com/abdullahwaheed0112/hallucination-attribution-study/main/figures/real/F1_baseline_accuracy_by_strata.png" alt="Baseline accuracy"></a>
+<p>Study app and benchmark analysis showing that the "first wrong step" label is debatable (kappa 0.261).</p>
+<p><sub>Python · JavaScript · co-authored research</sub></p>
+</td>
+</tr>
+</table>
 
----
+## Software and Systems
 
-### 📌 Student Performance & Dropout Analysis Dashboard
-
-**Tech Stack:** Python, Pandas, Scikit-learn, Matplotlib, Seaborn
-
-* Analyzed 4,400+ student records to identify factors contributing to academic dropout
-* Performed data cleaning, exploratory data analysis, and feature engineering
-* Built a Logistic Regression model achieving **82% prediction accuracy**
-* Designed dashboards to visualize dropout trends and performance metrics
-
----
-
-### 📌 UniSpace – University Resource Booking System
-
-**Tech Stack:** Python, Flask, MySQL, REST APIs
-
-* Developed a full-stack resource booking platform for classrooms, labs, and study spaces
-* Built backend APIs with role-based authentication
-* Implemented booking approval workflows
-* Designed relational database schemas for resource management
-* Contributed to system architecture and UI/UX planning
-
----
-
-### 📌 Desktop Distraction Detection System
-
-**Tech Stack:** Python, OpenCV, Machine Learning
-
-* Built a real-time computer vision system for distraction detection
-* Developed image-processing and classification pipelines
-* Trained machine learning models achieving approximately **85% accuracy**
-* Added automated alert mechanisms for real-time feedback
-
----
-
-## 🌱 Learning Roadmap 2026
-
-### Currently Learning
-
-* Advanced SQL
-* Machine Learning Algorithms
-* Probability & Statistics
-* Data Analytics
-* Data Visualization
-
-### Next Goals
-
-* Deep Learning
-* Computer Vision
-* Advanced Machine Learning
-* Data Engineering Fundamentals
-* MLOps Fundamentals
-* Cloud Computing (AWS)
+| Project | In one line | Role |
+|---|---|---|
+| [UniSpace](https://github.com/abdullahwaheed0112/UniSpace) | Room booking app, hardened with enforced roles, hashed passwords, an audit trail and 94 tests (Flask, MySQL) | Group project; later work mine |
+| [Parallel CSV parser](https://github.com/abdullahwaheed0112/Parallel-CSV-parser-in-C) | Multi-process pipeline with POSIX IPC and worker threads (C, C++) | Group; ingester and reporter |
+| [SmartDustbin](https://github.com/abdullahwaheed0112/SmartDustbin) | Camera-guided robot bin with a simulator and test harness (Python, OpenCV, ESP32) | Team; hardware and later tests |
 
 ---
 
-## 📈 Areas of Interest
+## Skills shown in these projects
 
-* Data Analytics
-* Machine Learning
-* Predictive Modeling
-* Computer Vision
-* Data Visualization
-* Database Systems
-* Data-Driven Software Development
-
----
-
-## 🤝 Connect With Me
-
-* LinkedIn: **https://www.linkedin.com/in/abdullah-waheed-05a5a1416/**
-* Email: **abdullahwaheed0112@gmail.com**
+| Area | Tools and methods |
+|---|---|
+| **Languages** | Python · SQL · C++ · C · JavaScript |
+| **Analysis and statistics** | pandas · NumPy · SciPy · statsmodels · confidence intervals · t-tests, ANOVA, chi-square · Simpson's paradox |
+| **Machine learning** | scikit-learn · XGBoost · PyTorch · CLIP embeddings · KNN retrieval · cross-validation |
+| **Data engineering** | MySQL · star schema · ETL · OLAP queries |
+| **Visualisation** | Power BI · Matplotlib · Seaborn · Plotly |
+| **Software** | Flask · REST APIs · pytest · Git |
 
 ---
 
-⭐ Always open to collaborating on Data Analytics, Machine Learning, and Data-Driven Software Projects.
+**Open to internships.** The fastest way to reach me is [email](mailto:abdullahwaheed0112@gmail.com).
